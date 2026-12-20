@@ -8,10 +8,15 @@ System Design For Code Refine
 
 #### 1. Users
 
+// step 1
+
 Assume 1 million registered users
 Active users per day: 10% => 100000 DAU (Daily Active Users)
 
 #### 2. Jobs
+
+
+// Step 2
 
 Assume 100000 Job in the database
 Average size per Job record: 1 KB
